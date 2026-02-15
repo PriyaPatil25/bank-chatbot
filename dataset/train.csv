@@ -1,0 +1,208 @@
+text                             , intent
+hello                            , greeting
+hi                               , greeting
+hey                              , greeting
+hii                              , greeting
+good morning                     , greeting
+good afternoon                   , greeting
+good evening                     , greeting
+hi there                         , greeting
+hello bank                       , greeting
+hey team                         , greeting
+namaste                          , greeting
+good day                         , greeting
+welcome                          , greeting
+start chat                       , greeting
+begin conversation               , greeting
+hello support                    , greeting
+hi customer care                 , greeting
+greetings                        , greeting
+howdy                            , greeting
+hola                             , greeting
+my balance                       , account_balance
+check balance                    , account_balance
+how much money is in my account  , account_balance
+available balance                , account_balance
+what is my available balance     , account_balance
+how much balance do i have       , account_balance
+show balance                     , account_balance
+how much money is in my account  , account_balance
+how much do i have in my account , account_balance
+what is the amount in my account , account_balance
+how much balance do i have       , account_balance
+available balance in my account  , account_balance
+can you tell me my balance       , account_balance
+balance enquiry                  , account_balance
+account balance                  , account_balance
+current balance                  , account_balance
+available balance                , account_balance
+savings balance                  , account_balance
+bank balance                     , account_balance
+how much money                   , account_balance
+remaining balance                , account_balance
+check my account                 , account_balance
+what is my balance               , account_balance
+balance check                    , account_balance
+show my savings                  , account_balance
+total balance                    , account_balance
+balance in account               , account_balance
+where is my card                 , card_arrival
+track my card                    , card_arrival
+card status                      , card_arrival
+when will card arrive            , card_arrival
+card delivery status             , card_arrival
+atm card status                  , card_arrival
+debit card tracking              , card_arrival
+new card delivery                , card_arrival
+card shipment status             , card_arrival
+expected delivery date           , card_arrival
+card not arrived                 , card_arrival
+card delayed                     , card_arrival
+when is my card coming           , card_arrival
+track debit card                 , card_arrival
+card delivery time               , card_arrival
+fund transfer                    , transfer_money
+send money                       , transfer_money
+transfer funds                   , transfer_money
+money transfer                   , transfer_money
+send money to account            , transfer_money
+transfer money to another account, transfer_money
+how to transfer money            , transfer_money
+upi transfer                     , transfer_money
+imps transfer                    , transfer_money
+neft transfer                    , transfer_money
+rtgs transfer                    , transfer_money
+send cash to friend              , transfer_money
+transfer balance                 , transfer_money
+transfer using mobile banking    , transfer_money
+I want to block my card          , block_card
+block debit card                 , block_card
+card block                       , block_card
+suspend my card                  , block_card
+card lost block                  , block_card
+report lost card                 , block_card
+block my atm card                , block_card
+card stolen block it             , block_card
+emergency card block             , block_card
+how to block card                , block_card
+stop my card transactions        , block_card
+deactivate debit card            , block_card
+block card immediately           , block_card
+urgent card block                , block_card
+personal loan                    , loan_inquiry
+I need a loan                    , loan_inquiry
+home loan apply                  , loan_inquiry
+education loan                   , loan_inquiry
+loan eligibility                 , loan_inquiry
+apply for loan                   , loan_inquiry
+car loan status                  , loan_inquiry
+loan emi details                 , loan_inquiry
+business loan                    , loan_inquiry
+loan calculator                  , loan_inquiry
+gold loan                        , loan_inquiry
+quick loan                       , loan_inquiry
+how to apply for a loan          , loan_inquiry
+loan options                     , loan_inquiry
+bank timing                      , branch_info
+branch timing                    , branch_info
+bank working hours               , branch_info
+branch working hours             , branch_info
+bank opening time                , branch_info
+bank closing time                , branch_info
+when does bank open              , branch_info
+when does bank close             , branch_info
+branch hours                     , branch_info
+branch location                  , branch_info
+find branch                      , branch_info
+nearest branch                   , branch_info
+branch address                   , branch_info
+branch contact number            , branch_info
+atm near branch                  , atm_info
+nearest atm                      , atm_info
+atm near me                      , atm_info
+find atm                         , atm_info
+atm location                     , atm_info
+atm address                      , atm_info
+atm nearby                       , atm_info
+where is atm                     , atm_info
+atm locator                      , atm_info
+atm in my area                   , atm_info
+atm map                          , atm_info
+atm close by                     , atm_info
+atm nearby location              , atm_info
+locate atm                       , atm_info
+atm directions                   , atm_info
+interest rates                   , interest_rate
+loan interest rate               , interest_rate
+savings interest rate            , interest_rate
+fd interest rate                 , interest_rate
+current interest rates           , interest_rate
+home loan interest               , interest_rate
+personal loan interest           , interest_rate
+deposit interest                 , interest_rate
+fd returns                       , interest_rate
+loan emi interest                , interest_rate
+savings account interest         , interest_rate
+fixed deposit rates              , interest_rate
+current rates                    , interest_rate
+bank interest rates              , interest_rate
+loan product interest            , interest_rate
+open new account                 , open_account
+account opening                  , open_account
+how to open account              , open_account
+open savings account             , open_account
+new bank account                 , open_account
+apply for account                , open_account
+zero balance account             , open_account
+start new account                , open_account
+open current account             , open_account
+open account online              , open_account
+account creation                 , open_account
+requirements for new account     , open_account
+register new account             , open_account
+savings account apply            , open_account
+current account open             , open_account
+update mobile number             , update_details
+change phone number              , update_details
+update address                   , update_details
+kyc update                       , update_details
+change email id                  , update_details
+modify email id                  , update_details
+update personal details          , update_details
+update kyc details               , update_details
+change address online            , update_details
+update pan details               , update_details
+update aadhar details            , update_details
+nominee change                   , update_details
+update bank info                 , update_details
+change contact info              , update_details
+update account info              , update_details
+register complaint               , complaint
+file a complaint                 , complaint
+raise complaint                  , complaint
+bank complaint                   , complaint
+service issue                    , complaint
+wrong deduction complaint        , complaint
+poor service complaint           , complaint
+refund not received              , complaint
+transaction failed complaint     , complaint
+atm complaint                    , complaint
+branch complaint                 , complaint
+loan complaint                   , complaint
+credit card complaint            , complaint
+insurance complaint              , complaint
+other complaint                  , complaint
+call me back                     , callback
+request callback                 , callback
+talk to executive                , callback
+customer support call            , callback
+speak to agent                   , callback
+human support                    , callback
+connect to representative        , callback
+urgent call back                 , callback
+escalate issue                   , callback
+customer executive               , callback
+need callback                    , callback
+call from bank                   , callback
+call back request                , callback
+request support call             , callback

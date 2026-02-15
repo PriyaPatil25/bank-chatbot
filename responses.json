@@ -1,0 +1,29 @@
+{
+  "greeting": "Welcome to our banking support service. How may I assist you today?",
+
+  "account_balance": "You can view your account balance through our mobile application, internet banking portal, or by visiting your nearest branch.",
+
+  "card_arrival": "Your debit card is typically delivered within 5 to 7 working days. You can track the delivery status using our mobile or internet banking services.",
+
+  "transfer_money": "You can transfer funds using UPI, NEFT, IMPS, or RTGS through our mobile application or internet banking. Please ensure the beneficiary has been added before initiating a transfer.",
+
+  "block_card": "If your card is lost or stolen, you can block it immediately through our mobile application or by contacting customer support.",
+
+  "loan_inquiry": "We offer personal, home, business and education loan products. For eligibility and application details, please visit our website or contact your nearest branch.",
+
+  "branch_info": "Our branches operate from 9:30 AM to 4:00 PM, Monday to Friday. Branch locations and contact details are available on our website and mobile application.",
+
+  "atm_info": "You can locate the nearest ATM using the ATM locator available in our mobile application or on our website.",
+
+  "interest_rate": "Interest rates vary by product and are subject to change. Please refer to the official website or mobile application for the latest savings, deposit and loan interest rates.",
+
+  "open_account": "You can open a new savings or current account online or by visiting your nearest branch with the required KYC documents.",
+
+  "update_details": "You may update your mobile number, address, email or KYC details through internet banking or by visiting your nearest branch.",
+
+  "complaint": "You can register a service complaint through customer support, the mobile application, or at your nearest branch. Our team will review and assist you promptly.",
+
+  "callback": "Please share your registered mobile number and a support representative will contact you shortly.",
+
+  "fallback": "I am unable to confidently identify your request. Please rephrase your message or contact customer support for further assistance."
+}
